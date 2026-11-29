@@ -1,0 +1,14 @@
+{
+  "name": "马赫前线 (MACH FRONTLINE)",
+  "short_name": "马赫前线",
+  "description": "硬核写实重金属 2D 竖屏机甲对推策略游戏 · 7 大战区 70 关战役",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#05080d",
+  "theme_color": "#05080d",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
